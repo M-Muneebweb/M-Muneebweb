@@ -8,7 +8,7 @@ Web Developer • AI Enthusiast • Student
 
 ## About Me
 
-I am a 9th grade student passionate about technology, programming, and artificial intelligence.  
+I am a 10th grade student passionate about technology, programming, and artificial intelligence.  
 I enjoy building practical web applications, experimenting with AI systems, and learning new technologies.
 
 My main focus areas include:
